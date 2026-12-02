@@ -1,0 +1,18 @@
+📱 ROTEIRO DE STORIES DE APOIO — P7-02 (Sundar Pichai × Sam Altman · IA + Devs)
+
+[STORY 1 — GANCHO DUELO + ENQUETE]
+• Visual: Repost da Capa P7-02 (Duelo Pichai × Altman)
+• Texto na tela: "Mais de 25% do código do Google já é feito com IA + Devs. E tem empresa ainda esperando 1 ano por um sistema... 😱"
+• Sticker Enquete: "Você já tentou tirar um sistema/app do papel?"
+  → Opção A: "Sim, mas achei caro/demorado"
+  → Opção B: "Quero começar agora!"
+
+[STORY 2 — VELOCÍMETRO S04]
+• Visual: Print da Lâmina S04 (Velocímetro Semicircular)
+• Texto na tela: "Só IA amadora quebra em produção. Fábrica antiga demora 1 ano. IA + Devs Sêniores ADS entrega em SEMANAS."
+• Sticker Caixinha de Perguntas: "Qual processo da sua empresa você queria automatizar primeiro?"
+
+[STORY 3 — CTA DIRETO]
+• Visual: Print da Lâmina S06 (Protótipo Navegável em Dias)
+• Texto na tela: "Lê o carrossel novo no feed! E se quiser ver o protótipo do seu sistema ainda este mês, clica aqui 👇"
+• Sticker Link: https://adscomunicacao.com.br (Texto: "MAPEAR MEU SISTEMA 👉")
