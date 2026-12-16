@@ -5,19 +5,19 @@
 ## Painel Comparativo (`2×1`)
 ![Painel Geral Pack 23](./qa_pack23_reforco_ag04_ag02_2x1.jpg)
 
-### RF01 — AG04 Reforçado · Verde Neon
-**Direção:** AG04 V2 Reforçado (Obsidian + Verde Dinheiro Neon + Selo 100% Satisfação + Faixa Blazing Verde · Yuri Hoodie #07)  
-**Downloads:** [PNG `1080×1350`](./RF01_Reforco_AG04_Verde_Sistema_Pague_Ao_Receber_Satisfacao_Total.png) · [JPG](./RF01_Reforco_AG04_Verde_Sistema_Pague_Ao_Receber_Satisfacao_Total.jpg) · [Copy TXT](./RF01_Reforco_AG04_Verde_Sistema_Pague_Ao_Receber_Satisfacao_Total_copy_meta_ads.txt)
+### RF01 — AG04 V2 · Verde Neon
+**Direção:** AG04 V2 (Pague Após a Conclusão em Amarelo · Sem Preço · Sem iOS/Android · Sem Selo 100% · Yuri Hoodie #07)  
+**Downloads:** [PNG `1080×1350`](./RF01_Reforco_AG04_Verde_Pague_Apos_Conclusao_Satisfacao_Total.png) · [JPG](./RF01_Reforco_AG04_Verde_Pague_Apos_Conclusao_Satisfacao_Total.jpg) · [Copy TXT](./RF01_Reforco_AG04_Verde_Pague_Apos_Conclusao_Satisfacao_Total_copy_meta_ads.txt)
 
-<img src="./RF01_Reforco_AG04_Verde_Sistema_Pague_Ao_Receber_Satisfacao_Total.jpg" alt="RF01" width="460" />
+<img src="./RF01_Reforco_AG04_Verde_Pague_Apos_Conclusao_Satisfacao_Total.jpg" alt="RF01" width="460" />
 
 ---
 
-### RF02 — AG02 Reforçado · Ouro & Esmeralda
-**Direção:** AG02 V2 Reforçado (Dark Suíço Ouro & Esmeralda + Selo 100% Satisfação + Faixa Ouro Full-Width · Yuri Bomber #01)  
-**Downloads:** [PNG `1080×1350`](./RF02_Reforco_AG02_Ouro_Sistema_Pague_Ao_Receber_Satisfacao_Total.png) · [JPG](./RF02_Reforco_AG02_Ouro_Sistema_Pague_Ao_Receber_Satisfacao_Total.jpg) · [Copy TXT](./RF02_Reforco_AG02_Ouro_Sistema_Pague_Ao_Receber_Satisfacao_Total_copy_meta_ads.txt)
+### RF02 — AG02 V2 · Ouro & Esmeralda
+**Direção:** AG02 V2 (Pague Após a Conclusão em Amarelo · Sem Preço · Sem iOS/Android · Sem Selo 100% · Yuri Bomber #01)  
+**Downloads:** [PNG `1080×1350`](./RF02_Reforco_AG02_Ouro_Pague_Apos_Conclusao_Satisfacao_Total.png) · [JPG](./RF02_Reforco_AG02_Ouro_Pague_Apos_Conclusao_Satisfacao_Total.jpg) · [Copy TXT](./RF02_Reforco_AG02_Ouro_Pague_Apos_Conclusao_Satisfacao_Total_copy_meta_ads.txt)
 
-<img src="./RF02_Reforco_AG02_Ouro_Sistema_Pague_Ao_Receber_Satisfacao_Total.jpg" alt="RF02" width="460" />
+<img src="./RF02_Reforco_AG02_Ouro_Pague_Apos_Conclusao_Satisfacao_Total.jpg" alt="RF02" width="460" />
 
 ---
 
